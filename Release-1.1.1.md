@@ -1,0 +1,1 @@
+Fix an issue where EdsdkLibrary.EdsCameraRef.ByReference#getValue() was called many times which resulted in many object created and WeakReference would GC for events handlers.
