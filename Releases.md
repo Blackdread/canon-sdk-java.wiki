@@ -1,5 +1,6 @@
 | Release    | Date       | javadoc    | API changes|
 |------------|------------|------------|------------|
+| [1.1.2](https://github.com/Blackdread/canon-sdk-java/wiki/Release-1.1.2) | 2019-02-27 | javadoc | API changes |
 | [1.1.1](https://github.com/Blackdread/canon-sdk-java/wiki/Release-1.1.1) | 2019-01-XX | javadoc | API changes |
 | 1.1.0 | 2018-12-16 | javadoc | API changes |
 | 1.0.0 | 2018-12-15 | javadoc | API changes |
