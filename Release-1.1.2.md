@@ -1,0 +1,1 @@
+Fix bug of NPE due to location null when framework ran from a jar
