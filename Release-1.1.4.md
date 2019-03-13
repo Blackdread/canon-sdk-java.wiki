@@ -1,0 +1,1 @@
+Fix [#4](https://github.com/Blackdread/canon-sdk-java/issues/4)
